@@ -121,18 +121,16 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <a href="https://github.com/devarif23">
-    <img height="180" width="49%" src="https://github-readme-stats.vercel.app/api?username=devarif23&show_icons=true&theme=radical&hide_border=true" alt="Arif Jahan's GitHub Stats" />
-  </a>
-  <a href="https://github.com/devarif23">
-    <img height="180" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devarif23&layout=compact&theme=radical&hide_border=true" alt="Arif Jahan's Top Languages" />
-  </a>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devarif23&theme=radical" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/devarif23">
-    <img width="70%" src="https://streak-stats.demolab.com?user=devarif23&theme=radical&hide_border=true" alt="Arif Jahan's GitHub Streak" />
-  </a>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devarif23&theme=radical" alt="GitHub Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devarif23&theme=radical" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=devarif23&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
